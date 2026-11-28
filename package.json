@@ -5,19 +5,19 @@
   "contributes": {
     "themes": [
       {
-        "label": "Leonida Sunset — Vice Night",
-        "path": "./themes/leonida-sunset-dark.json",
-        "uiTheme": "vs-dark"
+        "label": "San Marcos Sunset — Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/san-marcos-sunset-dark.json"
       },
       {
-        "label": "Leonida Sunset — Leonida Day",
-        "path": "./themes/leonida-sunset-light.json",
-        "uiTheme": "vs"
+        "label": "San Marcos Sunset — Day",
+        "uiTheme": "vs",
+        "path": "./themes/san-marcos-sunset-light.json"
       }
     ]
   },
-  "description": "A sunset palette over deep plum — dark 'Vice Night' and light 'Leonida Day'. Born as the theme of Kyungbin's Notes (dlrudqls99.github.io).",
-  "displayName": "Leonida Sunset",
+  "description": "A California sunset palette — magenta, violet and orange over deep plum, inspired by evenings in San Marcos, California. Dark and light variants.",
+  "displayName": "San Marcos Sunset",
   "engines": {
     "vscode": "^1.80.0"
   },
@@ -31,11 +31,11 @@
     "pink"
   ],
   "license": "MIT",
-  "name": "leonida-sunset",
+  "name": "san-marcos-sunset",
   "publisher": "dlrudqls99",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dlrudqls99/leonida-sunset"
+    "url": "https://github.com/dlrudqls99/san-marcos-sunset"
   },
   "version": "0.1.0"
 }
