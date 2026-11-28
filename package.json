@@ -1,0 +1,41 @@
+{
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Leonida Sunset — Vice Night",
+        "path": "./themes/leonida-sunset-dark.json",
+        "uiTheme": "vs-dark"
+      },
+      {
+        "label": "Leonida Sunset — Leonida Day",
+        "path": "./themes/leonida-sunset-light.json",
+        "uiTheme": "vs"
+      }
+    ]
+  },
+  "description": "A sunset palette over deep plum — dark 'Vice Night' and light 'Leonida Day'. Born as the theme of Kyungbin's Notes (dlrudqls99.github.io).",
+  "displayName": "Leonida Sunset",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "icon": "icon.png",
+  "keywords": [
+    "theme",
+    "dark",
+    "light",
+    "sunset",
+    "plum",
+    "pink"
+  ],
+  "license": "MIT",
+  "name": "leonida-sunset",
+  "publisher": "dlrudqls99",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dlrudqls99/leonida-sunset"
+  },
+  "version": "0.1.0"
+}
