@@ -13,6 +13,16 @@
         "label": "San Marcos Sunset — Day",
         "uiTheme": "vs",
         "path": "./themes/san-marcos-sunset-light.json"
+      },
+      {
+        "label": "Golden Gate Dusk",
+        "uiTheme": "vs-dark",
+        "path": "./themes/golden-gate-dusk.json"
+      },
+      {
+        "label": "Palo Alto Blush",
+        "uiTheme": "vs",
+        "path": "./themes/palo-alto-blush.json"
       }
     ]
   },
@@ -37,5 +47,5 @@
     "type": "git",
     "url": "https://github.com/dlrudqls99/san-marcos-sunset"
   },
-  "version": "0.1.1"
+  "version": "0.2.0"
 }
